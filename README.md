@@ -4,25 +4,26 @@ This project develops a machine learning model to predict customer churn for a s
 
 ## How to Run
 
-1.  **Clone the repository:**
-    ```bash
-    git clone <your-repo-url>
-    cd Customer_Churn_Prediction
-    ```
+1. **Clone the repository:**
 
-2.  **Set up a virtual environment:**
-    ```bash
-    python -m venv venv
-    .\venv\Scripts\activate
-    ```
+   ```bash
+   git clone <your-repo-url>
+   cd Customer_Churn_Prediction
+   ```
+2. **Set up a virtual environment:**
 
-3.  **Install dependencies:**
-    ```bash
-    pip install -r requirements.txt
-    ```
+   ```bash
+   python -m venv venv
+   .\venv\Scripts\activate
+   ```
+3. **Install dependencies:**
 
-4.  **Run the prediction script:**
-    ```bash
-    python churn_prediction.py
-    ```
-    The script will output the model's performance metrics, including a classification report.
+   ```bash
+   pip install -r requirements.txt
+   ```
+4. **Run the prediction script:**
+
+   ```bash
+   python churn_prediction.py
+   ```
+   The script will output the model's performance metrics, including a classification report.
